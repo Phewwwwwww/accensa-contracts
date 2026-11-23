@@ -26,3 +26,5 @@ fix_budget.sh
 fix_vault.sh
 fix_vault.py
 
+config.bat
+node_modules
